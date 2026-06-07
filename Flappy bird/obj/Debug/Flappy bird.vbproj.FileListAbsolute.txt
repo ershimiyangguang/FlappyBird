@@ -1,0 +1,13 @@
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\bin\Debug\Flappy bird.exe.config
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\bin\Debug\Flappy bird.exe
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\bin\Debug\Flappy bird.pdb
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\bin\Debug\Flappy bird.xml
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\obj\Debug\Flappy bird.vbproj.AssemblyReference.cache
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\obj\Debug\Flappy_bird.Form1.resources
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\obj\Debug\Flappy_bird.Resources.resources
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\obj\Debug\Flappy bird.vbproj.GenerateResource.cache
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\obj\Debug\Flappy bird.vbproj.CoreCompileInputs.cache
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\obj\Debug\Flappy bird.exe
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\obj\Debug\Flappy bird.xml
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\obj\Debug\Flappy bird.pdb
+C:\Users\150142\Desktop\vb\Flappy bird\Flappy bird\obj\Debug\Flappy bird.vbproj.SuggestedBindingRedirects.cache
